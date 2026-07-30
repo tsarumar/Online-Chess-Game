@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chess</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<main class="layout">
+
+    <section class="board-area">
+        <div class="captured-strip" id="captured-by-black"></div>
+
+        <div class="board-wrapper">
+            <div class="ranks" id="ranks"></div>
+            <div class="board" id="board"></div>
+            <div class="files" id="files"></div>
+        </div>
+
+        <div class="captured-strip" id="captured-by-white"></div>
+    </section>
+
+    <aside class="panel">
+        <h1>Chess</h1>
+
+        <div class="status" id="status">
+            <span class="turn-dot" id="turn-dot"></span>
+            <span id="status-text">White to move.</span>
+        </div>
+
+        <div class="panel-block">
+            <h2>Move history</h2>
+            <ol class="history" id="history"></ol>
+        </div>
+
+        <div class="controls">
+            <button id="restart" class="btn btn-primary">New game</button>
+            <button id="flip" class="btn">Flip board</button>
+        </div>
+
+        <p class="hint">Click a piece to see its legal moves, or drag it.</p>
+    </aside>
+
+</main>
+
+<div class="overlay hidden" id="promotion-overlay">
+    <div class="promotion-box">
+        <p>Promote to</p>
+        <div class="promotion-choices" id="promotion-choices"></div>
+    </div>
+</div>
+
+<script src="js/piece.js"></script>
+<script src="js/board.js"></script>
+<script src="js/game.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

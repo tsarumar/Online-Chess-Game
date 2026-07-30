@@ -1,0 +1,12 @@
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Node, if you ever add tooling
+node_modules/
+package-lock.json
